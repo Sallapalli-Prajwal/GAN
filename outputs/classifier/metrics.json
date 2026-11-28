@@ -1,0 +1,10 @@
+{
+  "test_accuracy": 0.9901,
+  "test_correct": 9901,
+  "test_total": 10000,
+  "epochs": 4,
+  "trained_on": "MNIST training split only",
+  "evaluated_on": "MNIST test split",
+  "elapsed_sec": 59.1217360496521,
+  "warning": "This accuracy is on real test images. Labels this model assigns to generated images are approximate estimates, not ground truth."
+}

@@ -1,0 +1,10 @@
+{
+  "generator_output_shape_ok": true,
+  "output_ranges_ok": true,
+  "discriminator_step_updates_discriminator": true,
+  "discriminator_step_leaves_generator_unchanged": true,
+  "generator_step_updates_generator": true,
+  "generator_step_leaves_discriminator_unchanged": true,
+  "conditional_shapes_ok": true,
+  "passed": true
+}

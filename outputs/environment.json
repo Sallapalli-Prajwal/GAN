@@ -1,0 +1,12 @@
+{
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.8.0+cpu",
+  "torchvision": "0.23.0+cpu",
+  "numpy": "2.2.6",
+  "matplotlib": "3.10.5",
+  "pillow": "11.3.0",
+  "cuda_available": false,
+  "device": "cpu",
+  "torch_num_threads": 12
+}

@@ -1,0 +1,5 @@
+Run: Label smoothing
+real_label (discriminator target on real images): 0.9
+fake_label (discriminator target on fake images): 0.0
+generator_target (target when training the generator): 1.0
+The label-smoothing experiment changes only real_label, from 1.0 to 0.9.
